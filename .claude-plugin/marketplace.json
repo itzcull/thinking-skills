@@ -1,0 +1,21 @@
+{
+  "name": "thinking-skills",
+  "owner": {
+    "name": "Will Cullen",
+    "url": "https://cullenlabs.com"
+  },
+  "metadata": {
+    "description": "Structured reasoning and mental model skills for AI coding agents",
+    "version": "1.0.0",
+    "repository": "https://github.com/itzcull/thinking-skills"
+  },
+  "plugins": [
+    {
+      "name": "thinking-skills",
+      "description": "Structured reasoning, decision frameworks, systems thinking, and communication skills",
+      "source": "./",
+      "strict": false,
+      "skills": []
+    }
+  ]
+}
