@@ -15,7 +15,32 @@
       "description": "Structured reasoning, decision frameworks, systems thinking, and communication skills",
       "source": "./",
       "strict": false,
-      "skills": []
+      "skills": [
+        "./skills/abstraction-laddering",
+        "./skills/balancing-feedback-loop",
+        "./skills/concept-map",
+        "./skills/confidence-determines-speed-vs-quality",
+        "./skills/conflict-resolution-diagram",
+        "./skills/connection-circles",
+        "./skills/cynefin-framework",
+        "./skills/decision-matrix",
+        "./skills/eisenhower-matrix",
+        "./skills/first-principles",
+        "./skills/hard-choice-model",
+        "./skills/iceberg-model",
+        "./skills/impact-effort-matrix",
+        "./skills/inversion",
+        "./skills/ishikawa-diagram",
+        "./skills/issue-trees",
+        "./skills/ladder-of-inference",
+        "./skills/minto-pyramid",
+        "./skills/ooda-loop",
+        "./skills/productive-thinking-model",
+        "./skills/reinforcing-feedback-loop",
+        "./skills/second-order-thinking",
+        "./skills/situation-behavior-impact",
+        "./skills/six-thinking-hats"
+      ]
     }
   ]
 }
